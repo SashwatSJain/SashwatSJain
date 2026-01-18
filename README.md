@@ -41,7 +41,6 @@ Most projects here are experiments, learning-oriented builds, or internal-use to
 
 - Website: https://sashwat.co  
 - LinkedIn: https://www.linkedin.com/in/jainsashwat  
-- Instagram: https://www.instagram.com/sashwatjain  
 - Twitter/X: https://x.com/sashwatjain15  
 - Substack: https://sashwat.substack.com
 
